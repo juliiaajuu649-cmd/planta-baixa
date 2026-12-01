@@ -1,0 +1,159 @@
+/* Fundo neutro quente (estilo papel/escritório) e tipografia escura suave */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f1ea;
+  color: #2c3539;
+  margin: 0;
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+header h1 {
+  color: #1e3a5f; /* Azul marinho corporativo */
+  margin-bottom: 6px;
+  letter-spacing: -0.5px;
+}
+
+header p {
+  color: #5c6b73;
+  font-size: 14px;
+  margin-top: 0;
+}
+
+/* Caixa referência que segura a imagem e os links */
+.planta {
+  position: relative;
+  width: 600px;
+  height: 400px;
+  box-shadow: 0 12px 30px rgba(30, 58, 95, 0.15);
+  border: 3px solid #1e3a5f;
+  border-radius: 10px;
+  overflow: hidden;
+  background-color: #ffffff;
+}
+
+.planta img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* Aparência dos botões sobrepostos (combinando com o tom amadeirado/âmbar da planta) */
+.comodo {
+  position: absolute;
+  border: 2px dashed #1e3a5f;
+  color: #1e3a5f;
+  background-color: rgba(255, 255, 255, 0.15);
+  font-weight: 700;
+  font-size: 13px;
+  text-decoration: none;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding-bottom: 6px;
+  box-sizing: border-box;
+  transition: all 0.25s ease;
+}
+
+/* Efeito ao passar o mouse: destaque em tom âmbar/madeira */
+.comodo:hover {
+  background-color: rgba(217, 119, 6, 0.25);
+  border: 2px solid #b45309;
+  color: #78350f;
+  cursor: pointer;
+}
+
+/* Posições de cada cômodo */
+.recepcao {
+  left: 0px;
+  top: 0px;
+  width: 200px;
+  height: 200px;
+}
+
+.reunioes {
+  left: 200px;
+  top: 0px;
+  width: 200px;
+  height: 200px;
+}
+
+.copa {
+  left: 400px;
+  top: 0px;
+  width: 200px;
+  height: 200px;
+}
+
+.escritorio {
+  left: 0px;
+  top: 200px;
+  width: 450px;
+  height: 200px;
+}
+
+.banheiro {
+  left: 450px;
+  top: 200px;
+  width: 150px;
+  height: 200px;
+}
+
+/* Caixa de informações (escondida até ser clicada) */
+.detalhes-comodos {
+  width: 600px;
+  margin-top: 22px;
+}
+
+.info {
+  display: none;
+  background-color: #ffffff;
+  padding: 22px;
+  border-radius: 10px;
+  border-left: 6px solid #b45309; /* Detalhe em tom madeira/cobre */
+  box-shadow: 0 6px 18px rgba(30, 58, 95, 0.08);
+  box-sizing: border-box;
+}
+
+/* Faz aparecer o cômodo clicado */
+.info:target {
+  display: block;
+}
+
+.info h2 {
+  margin-top: 0;
+  color: #1e3a5f;
+  font-size: 20px;
+  border-bottom: 1px solid #e2e8f0;
+  padding-bottom: 8px;
+}
+
+.info p {
+  color: #4a5568;
+  line-height: 1.5;
+}
+
+.info ul {
+  padding-left: 20px;
+  color: #2d3748;
+  line-height: 1.7;
+}
+
+.info ul li strong {
+  color: #b45309;
+}
+
+/* Rodapé */
+footer {
+  margin-top: 35px;
+  font-size: 13px;
+  color: #64748b;
+  text-align: center;
+}

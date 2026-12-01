@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Planta Baixa Interativa - Empresa</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Planta Baixa Interativa</h1>
+    <p>Clique em qualquer cômodo na imagem para visualizar os detalhes e equipamentos.</p>
+  </header>
+
+  <main>
+    <!-- Caixa que guarda a imagem e os botões clicáveis -->
+    <div class="planta">
+      <img src="planta.baixa.png" width="600" height="400" alt="Planta Baixa da Empresa">
+
+      <!-- Links clicáveis (o href deve ser idêntico ao id das divs lá embaixo) -->
+      <a class="comodo recepcao" href="#recepcao">Recepção</a>
+      <a class="comodo reunioes" href="#reunioes">Sala de Reuniões</a>
+      <a class="comodo copa" href="#copa">Copa</a>
+      <a class="comodo escritorio" href="#escritorio">Escritório</a>
+      <a class="comodo banheiro" href="#banheiro">Banheiro</a>
+    </div>
+
+    <!-- Blocos de informações (aparecem ao clicar no cômodo correspondente) -->
+    <section class="detalhes-comodos">
+
+      <div class="info" id="recepcao">
+        <h2>🏢 Recepção</h2>
+        <p>Área de atendimento inicial e recepção de clientes e visitantes.</p>
+        <ul>
+          <li><strong>Móveis:</strong> Balcão de atendimento, sofá e cadeira.</li>
+          <li><strong>Portas:</strong> Porta de entrada principal.</li>
+        </ul>
+      </div>
+
+      <div class="info" id="escritorio">
+        <h2>💻 Escritório</h2>
+        <p>Espaço principal de trabalho operacional da equipe.</p>
+        <ul>
+          <li><strong>Móveis:</strong> 4 mesas de trabalho, cadeiras e armário.</li>
+          <li><strong>Eletrônicos:</strong> Computadores e impressora.</li>
+        </ul>
+      </div>
+
+      <div class="info" id="reunioes">
+        <h2>📊 Sala de Reuniões</h2>
+        <p>Ambiente reservado para reuniões de equipe, alinhamentos e apresentações.</p>
+        <ul>
+          <li><strong>Móveis:</strong> Mesa de reunião e 6 cadeiras.</li>
+          <li><strong>Eletrônicos e Portas:</strong> TV e porta de acesso.</li>
+        </ul>
+      </div>
+
+      <div class="info" id="copa">
+        <h2>☕ Copa</h2>
+        <p>Área de descanso e refeições rápidas dos colaboradores.</p>
+        <ul>
+          <li><strong>Eletrodomésticos:</strong> Geladeira e micro-ondas.</li>
+          <li><strong>Móveis, Hidráulica e Portas:</strong> Pia, mesa e porta.</li>
+        </ul>
+      </div>
+
+      <div class="info" id="banheiro">
+        <h2>🚻 Banheiro</h2>
+        <p>Instalação sanitária para uso dos colaboradores e visitantes.</p>
+        <ul>
+          <li><strong>Hidráulica e Portas:</strong> Vaso sanitário, pia e porta.</li>
+        </ul>
+      </div>
+
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 • Desenvolvido com HTML, CSS e Figma.</p>
+  </footer>
+
+</body>
+</html>
